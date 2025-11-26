@@ -1,0 +1,17 @@
+.container { 
+max-width: 500px; 
+margin: 0 auto; 
+padding: 20px; 
+} 
+.todo-input { 
+display: flex; 
+gap: 10px; 
+margin-bottom: 20px; 
+} 
+.todo-list li { 
+display: flex; 
+justify-content: space-between; 
+padding: 8px; 
+background: #f0f0f0; 
+margin-bottom: 10px; 
+}
